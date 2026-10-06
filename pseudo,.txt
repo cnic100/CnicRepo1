@@ -1,0 +1,27 @@
+Request a positive number from user,
+Determine if number provided is greater than zero,
+If number provided by user is not greater than zero, request additional numbers from user until user provides a zero value, 
+Once a zero value has been provided by user, determine and return the largest number from amongst those provided by user
+
+Request user to input user's name,
+Store user's name as a variable called first_name,
+print(first_name, "Hello' World")
+
+User provides a set of any length of integers,
+Sum the values of all integers in the set provided by user,
+Divide the sum of the set of integers by the total number of integers in the set,
+Print the result per set as the average per set of integers 
+
+Request user to input a grocery list, 
+Request user to identify all items not yet purchased,
+Isolate the list of items not yet purchased and alphabetize the list, 
+Print the alphabetized list of items not yet purchased. 
+
+Begin,
+Read X 
+Read Y
+Compute S = X + Y
+Compute A = S / 2
+Compute P = X * Y
+Write S, A, P
+End 
